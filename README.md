@@ -10,3 +10,8 @@ cd Hyprland-Dots
 chmod +x install.sh
 ./install.sh
 ```
+
+
+## Preview
+
+![Hyprland-Dots Screenshot](assets/screenshots/desktop.png)
