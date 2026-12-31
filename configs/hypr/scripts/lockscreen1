@@ -1,0 +1,9 @@
+#!/bin/sh
+
+LOCKSCREEN="$HOME/.config/quickshell/Lockscreen1.qml"
+
+if pgrep -af "qs -p $LOCKSCREEN" >/dev/null; then
+    exit 0
+fi
+
+exec qs -p "$LOCKSCREEN"

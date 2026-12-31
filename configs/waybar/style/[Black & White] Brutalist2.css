@@ -1,0 +1,71 @@
+/* ================================
+   BLACK & WHITE – OUTLINE ONLY
+   ================================ */
+
+* {
+  all: unset;
+  font-family: "JetBrainsMono Nerd Font";
+  font-size: 14px;
+  font-weight: bold;
+}
+
+/* ---- OUTER BAR ONLY ---- */
+window#waybar {
+  background: #000000;
+  color: #ffffff;
+
+  border: 2px solid #ffffff;
+  border-radius: 8px;
+
+  padding: 10px 16px;     /* BIGGER BAR */
+  min-height: 64px;       /* FORCE HEIGHT */
+}
+
+/* ---- ABSOLUTELY NO INNER BORDERS ---- */
+#waybar * {
+  border: none;
+  box-shadow: none;
+  outline: none;
+}
+
+/* ---- MODULES ---- */
+#battery,
+#clock,
+#cpu,
+#memory,
+#network,
+#pulseaudio,
+#temperature,
+#tray,
+#idle_inhibitor,
+#custom-menu,
+#custom-lock,
+#custom-light_dark,
+#custom-power,
+#workspaces {
+  padding: 0 10px;
+  color: #ffffff;
+}
+
+/* ---- WORKSPACES ---- */
+#workspaces button {
+  background: transparent;
+  color: #ffffff;
+  padding: 2px 8px;
+}
+
+#workspaces button.active {
+  background: #ffffff;
+  color: #000000;
+}
+
+#workspaces button.urgent {
+  background: #ffffff;
+  color: #000000;
+}
+
+/* ---- BATTERY CRITICAL (MONO) ---- */
+#battery.critical:not(.charging) {
+  background: #ffffff;
+  color: #000000;
+}

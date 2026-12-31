@@ -1,0 +1,30 @@
+hyprland hypridle hyprlock wlogout waybar rofimoji rofi awww quickshell
+
+FOnts"
+local/adwaita-fonts 51.0-2
+    The typefaces for GNOME
+local/gnu-free-fonts 20120503-9
+    A free family of scalable outline fonts
+local/gsfonts 20200910-6
+    (URW)++ base 35 font set
+local/noto-fonts 1:2026.09.01-1
+    Google Noto TTF fonts
+local/noto-fonts-cjk 20240730-1
+    Google Noto CJK fonts
+local/noto-fonts-emoji 1:2.051-1
+    Google Noto Color Emoji font
+local/noto-fonts-extra 1:2026.09.01-1
+    Google Noto TTF fonts - additional variants
+local/ttf-bitstream-vera 1.10-16
+    Bitstream Vera fonts.
+local/ttf-croscore 20220810-3
+    Chrome OS core fonts
+local/ttf-dejavu 2.37+18+g9b5d1b2f-8
+    Font family based on the Bitstream Vera Fonts with a wider range of characters
+local/ttf-jetbrains-mono-nerd 3.5.1-2 (nerd-fonts)
+    Patched font JetBrains Mono from nerd fonts library
+local/ttf-roboto 3.016-1
+    Google's signature family of fonts
+local/xorg-fonts-encodings 1.1.0-2 (xorg-fonts xorg)
+    X.org font encoding files
+"

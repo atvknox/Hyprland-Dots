@@ -1,0 +1,5 @@
+# Fonts referenced by the staged Waybar styles
+ttf-jetbrains-mono-nerd
+otf-font-awesome
+ttf-roboto
+noto-fonts

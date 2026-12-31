@@ -1,0 +1,26 @@
+/* ===== Mono Outline Override ===== */
+
+/* kill all inner borders */
+* {
+    border: 0px;
+    border-color: transparent;
+}
+
+/* force black background everywhere */
+window,
+mainbox,
+listview,
+inputbar,
+custombox,
+mode-switcher,
+textbox,
+entry {
+    background-color: #000000;
+}
+
+/* SINGLE outer outline */
+window {
+    border: 2px;
+    border-color: #ffffff;
+    border-radius: 14px;
+}

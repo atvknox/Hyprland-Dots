@@ -1,0 +1,25 @@
+window { 
+    background-color: #000000; 
+}
+
+button { 
+    background: #000000; 
+    color: #ffffff; 
+    border: 2px solid #ffffff;
+    font-size: 24pt; 
+    padding: 20px 30px;
+    margin: 0px;
+    border-radius: 0px;
+    font-weight: bold;
+}
+
+button:hover { 
+    background: #ffffff; 
+    color: #000000; 
+    border: 2px solid #ffffff;
+}
+
+grid, box { 
+    margin: 0px; 
+    padding: 0px; 
+}

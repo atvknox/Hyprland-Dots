@@ -1,0 +1,49 @@
+ /* wallust template - colors-rofi */
+
+* {
+active-background: #919292;
+active-foreground: #E4E4E4;
+normal-background: #000000;
+normal-foreground: #E4E4E4;
+urgent-background: #A2A2A2;
+urgent-foreground: #E4E4E4;
+
+alternate-active-background: #818182;
+alternate-active-foreground: #E4E4E4;
+alternate-normal-background: #000000;
+alternate-normal-foreground: #E4E4E4;
+alternate-urgent-background: #000000;
+alternate-urgent-foreground: #E4E4E4;
+
+selected-active-background: #A2A2A2;
+selected-active-foreground: #E4E4E4;
+selected-normal-background: #A2A2A2;
+selected-normal-foreground: #E4E4E4;
+selected-urgent-background: #919292;
+selected-urgent-foreground: #E4E4E4;
+
+background-color: #000000;
+background: rgba(0,0,0,0.7);
+foreground: #E4E4E4;
+border-color: #919292;
+
+color0: #0E0E0E;
+color1: #484848;
+color2: #545455;
+color3: #616161;
+color4: #6D6D6E;
+color5: #797A7A;
+color6: #868686;
+color7: #D0D0D0;
+color8: #929292;
+color9: #606061;
+color10: #707171;
+color11: #818182;
+color12: #919292;
+color13: #A2A2A2;
+color14: #B2B3B3;
+color15: #D0D0D0;
+
+
+}
+

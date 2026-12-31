@@ -1,0 +1,4 @@
+# Arch User Repository packages
+wlogout
+hyprshade
+

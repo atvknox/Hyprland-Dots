@@ -1,0 +1,93 @@
+/* ================================
+   BLACK & WHITE BRUTALIST WAYBAR
+   ================================ */
+
+* {
+  all: unset;
+  font-family: "JetBrainsMono Nerd Font";
+  font-size: 13px;
+  font-weight: bold;
+}
+
+/* ---- BAR ---- */
+window#waybar {
+    background: #000000;
+    color: #ffffff;
+    border: 2px solid #ffffff;
+    border-radius: 10px; /* rounded edges */
+    padding: 8px 12px;   /* restore bigger bar size */
+    min-height: 28px;    /* ensure height stays */
+}
+
+/* ---- MODULES ---- */
+#clock,
+#cpu,
+#memory,
+#battery,
+#network,
+#pulseaudio,
+#temperature,
+#tray,
+#idle_inhibitor,
+#custom-menu,
+#custom-light_dark,
+#custom-lock,
+#custom-power {
+  padding: 2px 8px;
+  border-left: 1px solid #ffffff;
+  color: #ffffff;
+}
+
+/* First module: no left border */
+.modules-left > widget:first-child > *,
+.modules-center > widget:first-child > *,
+.modules-right > widget:first-child > * {
+  border-left: none;
+}
+
+/* ---- WORKSPACES ---- */
+#workspaces {
+  padding: 0 4px;
+}
+
+#workspaces button {
+  background: transparent;
+  color: #ffffff;
+  border: 1px solid #ffffff;
+  margin: 2px;
+  padding: 0 6px;
+  border-radius: 0;
+}
+
+#workspaces button.active {
+  background: #ffffff;
+  color: #000000;
+}
+
+#workspaces button.urgent {
+  background: #ffffff;
+  color: #000000;
+}
+
+/* ---- TRAY ---- */
+#tray > .passive {
+  -gtk-icon-effect: dim;
+}
+
+#tray > .needs-attention {
+  -gtk-icon-effect: highlight;
+}
+
+/* ---- STATES ---- */
+#battery.critical:not(.charging),
+#network.disconnected,
+#pulseaudio.muted {
+  background: #ffffff;
+  color: #000000;
+}
+
+/* ---- NO ANIMATIONS ---- */
+* {
+  transition: none;
+  animation: none;
+}

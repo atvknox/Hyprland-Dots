@@ -1,0 +1,93 @@
+/* =================================
+   BLACK & WHITE – OUTER BORDER ONLY
+   ================================= */
+
+* {
+  font-family: "JetBrainsMono Nerd Font";
+  font-weight: bold;
+  font-size: 97%;
+  padding: 1px;
+  border: none;
+  box-shadow: none;
+}
+
+/* ---- WAYBAR CONTAINER ---- */
+window#waybar {
+  background-color: #000000;
+  color: #ffffff;
+
+  border-width: 2px;
+  border-style: solid;
+  border-color: #ffffff;
+  border-radius: 10px;
+
+  /* compensate for border so bar feels same size */
+  padding-top: 5px;
+  padding-bottom: 5px;
+  padding-left: 6px;
+  padding-right: 6px;
+}
+
+/* ---- MODULES (NO INNER BORDERS) ---- */
+#battery,
+#clock,
+#cpu,
+#memory,
+#network,
+#pulseaudio,
+#temperature,
+#tray,
+#idle_inhibitor,
+#workspaces,
+#custom-menu,
+#custom-lock,
+#custom-light_dark,
+#custom-power {
+  color: #ffffff;
+  padding-top: 3px;
+  padding-bottom: 3px;
+  padding-left: 6px;
+  padding-right: 6px;
+}
+
+/* ---- ABSOLUTE NO INNER BORDERS ---- */
+#waybar * {
+  border: none;
+  outline: none;
+  box-shadow: none;
+}
+
+/* ---- WORKSPACES ---- */
+#workspaces button {
+  background-color: transparent;
+  color: #ffffff;
+  padding-left: 4px;
+  padding-right: 4px;
+}
+
+#workspaces button.active {
+  background-color: #ffffff;
+  color: #000000;
+}
+
+#workspaces button.urgent {
+  background-color: #ffffff;
+  color: #000000;
+}
+
+/* ---- BATTERY CRITICAL (MONO, NO COLORS) ---- */
+@keyframes blink {
+  to {
+    color: #000000;
+  }
+}
+
+#battery.critical:not(.charging) {
+  color: #ffffff;           /* red text */
+  animation-name: blink;
+  animation-duration: 3s;
+  animation-timing-function: steps(12);
+  animation-iteration-count: infinite;
+  animation-direction: alternate;
+}
+

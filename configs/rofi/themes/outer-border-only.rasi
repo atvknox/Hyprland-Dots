@@ -1,0 +1,9 @@
+/* Outer border only – white outline */
+window {
+    background-color: @background-color; /* keeps wallust black/other bg */
+    border-radius: 10px;
+    padding: 0px;
+    /* hack: outer border via box-shadow */
+    box-shadow: 0 0 0 2px #ffffff;
+}
+

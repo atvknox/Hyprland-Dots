@@ -1,0 +1,7 @@
+layout = horizontal
+columns = 6
+spacing = 0
+margin = 0
+button_size = 140
+hide_icons = true
+show_text = true

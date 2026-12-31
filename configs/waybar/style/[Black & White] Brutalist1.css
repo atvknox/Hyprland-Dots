@@ -1,0 +1,64 @@
+/* ================================
+   BLACK & WHITE OUTLINE WAYBAR
+   ================================ */
+
+* {
+  all: unset;
+  font-family: "JetBrainsMono Nerd Font";
+  font-size: 13px;
+  font-weight: bold;
+}
+
+/* ---- BAR OUTLINE ONLY ---- */
+window#waybar {
+  background: #000000;
+  color: #ffffff;
+  border: 2px solid #ffffff;
+  padding: 4px 8px;
+}
+
+/* ---- MODULES (NO BORDERS) ---- */
+#battery,
+#clock,
+#cpu,
+#memory,
+#network,
+#pulseaudio,
+#temperature,
+#tray,
+#idle_inhibitor,
+#custom-menu,
+#custom-lock,
+#custom-light_dark,
+#custom-power {
+  padding: 0 8px;
+  color: #ffffff;
+}
+
+/* ---- WORKSPACES ---- */
+#workspaces button {
+  background: transparent;
+  color: #ffffff;
+  padding: 0 6px;
+}
+
+#workspaces button.active {
+  background: #ffffff;
+  color: #000000;
+}
+
+#workspaces button.urgent {
+  background: #ffffff;
+  color: #000000;
+}
+
+/* ---- BATTERY CRITICAL (MONO) ---- */
+#battery.critical:not(.charging) {
+  background: #ffffff;
+  color: #000000;
+}
+
+/* ---- TRAY ---- */
+#tray > .passive {
+  -gtk-icon-effect: dim;
+}
