@@ -15,3 +15,7 @@ chmod +x install.sh
 ## Preview
 
 ![Hyprland-Dots Screenshot](assets/screenshots/desktop.png)
+
+
+## Disclaimer:
+- Some things might feel off or may not be configured properly. Use these configs at your own risk. I'm not responsible for any issues or damage caused by their use.
